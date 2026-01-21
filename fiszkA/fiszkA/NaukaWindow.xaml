@@ -1,0 +1,55 @@
+<Window x:Class="fiszkA.NaukaWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Nauka" Height="450" Width="800" WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            
+            <TextBlock x:Name="PolePytania" 
+                       FontSize="32" 
+                       FontWeight="Bold" 
+                       TextAlignment="Center" 
+                       TextWrapping="Wrap" 
+                       Margin="0,0,0,30"/>
+
+            <TextBlock x:Name="PoleOdpowiedzi" 
+                       FontSize="24" 
+                       TextAlignment="Center" 
+                       TextWrapping="Wrap" 
+                       Foreground="#555555"
+                       Margin="0,0,0,40"/>
+
+            <Button x:Name="BtnPokaz" 
+                    Content="Pokaż odpowiedź" 
+                    Click="PokazOdpowiedz_Click" 
+                    Width="200" 
+                    Height="50" 
+                    FontSize="18"/>
+
+            <StackPanel x:Name="PanelOceny" 
+                        Orientation="Horizontal" 
+                        HorizontalAlignment="Center" 
+                        Margin="0,20,0,0" 
+                        Visibility="Collapsed">
+                
+                <Button Content="NIE UMIEM 😞" 
+                        Click="NieUmiem_Click" 
+                        Width="150" 
+                        Height="50" 
+                        Margin="0,0,20,0" 
+                        Background="#FFCCCC" 
+                        BorderBrush="Red"
+                        FontSize="16"/>
+
+                <Button Content="UMIEM 😎" 
+                        Click="Umiem_Click" 
+                        Width="150" 
+                        Height="50" 
+                        Background="#CCFFCC" 
+                        BorderBrush="Green"
+                        FontSize="16"/>
+            </StackPanel>
+
+        </StackPanel>
+    </Grid>
+</Window>

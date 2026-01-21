@@ -1,0 +1,37 @@
+﻿<Window x:Class="fiszkA.MainWindow"  
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:fiszkA"
+        mc:Ignorable="d"
+        Title="Fiszki - Menu Główne" Height="300" Width="400"
+        WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize">
+        <!-- tworzymy tutaj okno aplikacjj -->
+    <Grid> <!-- wyznaczamy tutaj obszar roboczy -->
+       
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="200">
+            <!--układamy tutaj elemnty  w jednym kierunku -->
+            
+            <TextBlock Text="Witaj w FiszkA!" 
+                       FontSize="22" 
+                       HorizontalAlignment="Center" 
+                       Margin="10"/>    <!-- kod odpowiada za wyświetelnie  napisu Witaj w Fiszka!-->
+            
+            <Button x:Name="PrzyciskStart" 
+                    Content="Rozpocznij naukę" 
+                    Margin="5" 
+                    Padding="10"
+                    Click="PrzyciskStart_Click"/>
+            <!--Click="PrzyciskStart_Click"/> łączy ten przycisk z
+                     konkretną metodą w pliku  MainWindow.xaml.cs: private void PrzyciskStart_Click(object sender, RoutedEventArgs e)-->
+                    
+            <Button x:Name="PrzyciskWyjscie" 
+                    Content="Zakończ" 
+                    Margin="5" 
+                    Padding="10"
+                    Click="PrzyciskWyjscie_Click"/>
+
+        </StackPanel>
+    </Grid>
+</Window>

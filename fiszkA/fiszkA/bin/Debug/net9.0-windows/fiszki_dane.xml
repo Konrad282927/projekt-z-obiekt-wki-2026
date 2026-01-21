@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfAlbum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Album>
+    <Nazwa>Stolice</Nazwa>
+    <Fiszki>
+      <Fiszka>
+        <Pytanie>Polska</Pytanie>
+        <Odpowiedz>Warszawa</Odpowiedz>
+      </Fiszka>
+      <Fiszka>
+        <Pytanie>Niemcy</Pytanie>
+        <Odpowiedz>Berlin</Odpowiedz>
+      </Fiszka>
+    </Fiszki>
+  </Album>
+  <Album>
+    <Nazwa>Matematyka</Nazwa>
+    <Fiszki>
+      <Fiszka>
+        <Pytanie>2 + 2</Pytanie>
+        <Odpowiedz>4</Odpowiedz>
+      </Fiszka>
+    </Fiszki>
+  </Album>
+  <Album>
+    <Nazwa>ang</Nazwa>
+    <Fiszki>
+      <Fiszka>
+        <Pytanie>cat</Pytanie>
+        <Odpowiedz>kot</Odpowiedz>
+      </Fiszka>
+      <Fiszka>
+        <Pytanie>dog</Pytanie>
+        <Odpowiedz>pies</Odpowiedz>
+      </Fiszka>
+    </Fiszki>
+  </Album>
+</ArrayOfAlbum>

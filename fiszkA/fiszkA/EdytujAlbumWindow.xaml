@@ -1,0 +1,32 @@
+<Window x:Class="fiszkA.EdytujAlbumWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Edytuj Album" Height="500" Width="400">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="Nazwa Albumu:" FontWeight="Bold"/>
+            <TextBox x:Name="InputNazwaAlbumu" Margin="0,5,0,10" Height="25"/>
+
+            <TextBlock Text="Lista Fiszek (Kliknij, aby edytować):" FontWeight="Bold"/>
+            
+            <ListBox x:Name="ListaFiszekEdycja" Height="150" Margin="0,5,0,5" 
+                     SelectionChanged="ListaFiszek_Wybrano"/>
+
+            <Button Content="Usuń zaznaczoną fiszkę" Click="UsunFiszke_Click" Margin="0,0,0,10" Background="#FFCCCC"/>
+
+            <TextBlock Text="Edycja / Dodawanie:" FontWeight="Bold" Margin="0,10,0,0"/>
+            <StackPanel Orientation="Horizontal" Margin="0,5,0,5">
+                <TextBox x:Name="InputPytanie" Width="120" Margin="0,0,5,0" Tag="Pytanie" Text=""/>
+                <TextBox x:Name="InputOdpowiedz" Width="120" Margin="0,0,5,0" Tag="Odpowiedź" Text=""/>
+            </StackPanel>
+            
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="Dodaj Nową" Click="DodajFiszke_Click" Width="100" Margin="0,0,10,0"/>
+                <Button x:Name="BtnZapiszZmiane" Content="Zatwierdź Zmianę" Click="ZapiszZmianeFiszki_Click" Width="120" Background="#FFFFE0" IsEnabled="False"/>
+            </StackPanel>
+
+            <Separator Margin="0,20"/>
+            <Button Content="ZAPISZ ZMIANY W BAZIE" Click="ZapiszZmiany_Click" Height="40" Background="#DDFFDD" FontWeight="Bold" FontSize="14"/>
+        </StackPanel>
+    </Grid>
+</Window>

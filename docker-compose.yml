@@ -1,0 +1,18 @@
+services:
+  mariadb:
+    build:
+      context: mariadb
+    container_name: ${COMPOSE_PROJECT_NAME}-mariadb
+    hostname: ${COMPOSE_PROJECT_NAME}-mariadb
+    working_dir: /application
+    volumes:
+      - ./mariadb/config/my.cnf:/etc/mysql/conf.d/my.cnf:ro
+      - ./mariadb/db-init/:/docker-entrypoint-initdb.d/
+    environment:
+      - MARIADB_USER=${COMPOSE_PROJECT_NAME}
+      - MARIADB_PASSWORD=${PASSWORD}
+      - MARIADB_ROOT_PASSWORD=${PASSWORD}
+      - MARIADB_DATABASE=${COMPOSE_PROJECT_NAME}
+      - TZ=Europe/Warsaw
+    ports:
+      - ${EXPOSED_DB_PORT}:3306
